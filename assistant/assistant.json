@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "name": "Power BI 助手",
+  "description": "用 Power BI 完成数据清洗、语义建模、PBIR 可视化、刷新验证与客户交付。组合 pbi-cli、Microsoft Power BI Modeling MCP 和可复用交付经验。",
+  "recommended_prompts": [
+    "帮我把这份 Excel 数据做成 Power BI 可视化看板",
+    "清洗这份数据并导入 Power BI",
+    "给这个报表加一个柱状图和筛选器",
+    "把这个报表打包交付给客户，路径要能在客户电脑上直接刷新"
+  ],
+  "required_skills": [
+    "Power BI Report",
+    "Power BI Visuals",
+    "Power BI Modeling",
+    "Power BI Partitions & Expressions",
+    "Power BI Filters",
+    "Power BI Themes",
+    "Power BI Pages",
+    "Power BI DAX",
+    "Power BI Deployment",
+    "Power BI Diagnostics",
+    "Power BI Documentation",
+    "Power BI Security",
+    "Power BI Custom Visuals",
+    "power-bi-delivery-memory"
+  ],
+  "optional_aionui_builtin_skills": [
+    "officecli-xlsx",
+    "officecli-docx",
+    "deep-research"
+  ],
+  "required_mcps": [
+    "powerbi-modeling"
+  ],
+  "rules_file": "rules.md"
+}

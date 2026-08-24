@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.pbix
+*.pbit
+*.xlsx
+*.xlsm
+*.csv
+*.zip
+.pbi/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+desktop.ini
+Thumbs.db
