@@ -30,5 +30,5 @@ if ($LASTEXITCODE -ne 0) {
 
 Write-Host "pbi-cli-tool: $packageVersion"
 Write-Host "Node.js: $(& node --version)"
-Write-Host "Power BI skills: $((Get-ChildItem -LiteralPath "$PSScriptRoot/../skills" -Directory).Count)"
-Write-Host "Prerequisite check passed. Follow INSTALL_AIONUI.md to import the assistant."
+Write-Host "Power BI skills: $((Get-ChildItem -LiteralPath "$PSScriptRoot/../.agents/skills" -Directory).Count)"
+Write-Host "Prerequisite check passed. Follow INSTALL.md for your agent."

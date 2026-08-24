@@ -9,7 +9,7 @@ This repository combines configuration and workflow guidance around the followin
 - Version: `v3.11.1`
 - License: MIT; see `third_party/pbi-cli/LICENSE` and `third_party/pbi-cli/NOTICE`
 
-The local `power-bi-delivery-memory` skill is an original compatibility and delivery workflow layer maintained by this repository.
+The local `power-bi-agent` and `power-bi-delivery-memory` skills are original orchestration, compatibility, and delivery workflow layers maintained by this repository.
 
 ## Microsoft Power BI Modeling MCP
 

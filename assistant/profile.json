@@ -9,6 +9,7 @@
     "把这个报表打包交付给客户，路径要能在客户电脑上直接刷新"
   ],
   "required_skills": [
+    "power-bi-agent",
     "Power BI Report",
     "Power BI Visuals",
     "Power BI Modeling",
@@ -24,7 +25,7 @@
     "Power BI Custom Visuals",
     "power-bi-delivery-memory"
   ],
-  "optional_aionui_builtin_skills": [
+  "optional_external_skills": [
     "officecli-xlsx",
     "officecli-docx",
     "deep-research"
@@ -32,5 +33,5 @@
   "required_mcps": [
     "powerbi-modeling"
   ],
-  "rules_file": "rules.md"
+  "orchestrator_skill": "power-bi-agent"
 }
